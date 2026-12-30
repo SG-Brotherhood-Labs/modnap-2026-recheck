@@ -1,0 +1,11 @@
+{
+  "pymol_version_used": "3.1.0",
+  "source_commit": "fb2bee90fa95b3e27f9009feff1bd059f2460f91",
+  "pairs": [
+    {"ccd": "0C", "pdb": "6ZW3", "reported_rmsd": 4.89, "aligned_rmsd": 4.899148, "aligned_atoms": 266, "pre_refinement_rmsd": 7.946346, "pre_refinement_atoms": 338},
+    {"ccd": "5IU", "pdb": "3BSU", "reported_rmsd": 18.83, "aligned_rmsd": 18.835627, "aligned_atoms": 1638, "pre_refinement_rmsd": 19.820177, "pre_refinement_atoms": 1687}
+  ],
+  "source_inf_all": {"6ZW3": 0.0, "3BSU": 0.7723},
+  "paper_tm": {"6ZW3": 0.23},
+  "repository_tm": {"6ZW3": 0.24}
+}
